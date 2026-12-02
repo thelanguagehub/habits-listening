@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Rewiring Your Brain | Natural English Listening</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+:root{--ink:#2b2d42;--muted:#6b6a7c;--paper:#f7f2ea;--line:#e3d9c9;--accent:#d9a35a;--good:#1f7a5a;--bad:#b3362f;--card:#fffdf9;--soft:#f0e8db;--sel:#f8e9cf;--on:#fffdf9;--hdr:#2f3350;--hdrt:#f7f2ea;--hl:#b4532a;--hl2:#1f6f8b;--hf:Lora,Georgia,serif;--bf:"Source Sans 3",system-ui,sans-serif;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#efe9df;--muted:#b3aabb;--paper:#1b1a22;--line:#36323f;--good:#6fd4a0;--bad:#f09088;--card:#25232d;--soft:#2d2a37;--sel:#3d3324;--on:#1b1a22;--hdr:#2c2a40;--hdrt:#efe9df;--hl:#f0a37c;--hl2:#7cc4dc;color-scheme:dark}}
+:root[data-theme=dark]{--ink:#efe9df;--muted:#b3aabb;--paper:#1b1a22;--line:#36323f;--good:#6fd4a0;--bad:#f09088;--card:#25232d;--soft:#2d2a37;--sel:#3d3324;--on:#1b1a22;--hdr:#2c2a40;--hdrt:#efe9df;--hl:#f0a37c;--hl2:#7cc4dc;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--bf);padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+main{max-width:1180px;margin:auto;padding:28px 24px 40px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:28px;align-items:start}
+header{grid-column:1/-1;background:var(--hdr);color:var(--hdrt);border-radius:10px;padding:36px 40px;border-bottom:5px solid var(--accent)}
+.eyebrow{display:inline-block;background:var(--accent);color:#2b1f3a;border-radius:4px;padding:3px 12px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+h1{font:600 clamp(34px,5vw,52px)/1.1 var(--hf);letter-spacing:-.01em;margin:16px 0 10px}h1 em{font-weight:400;color:var(--accent)}p{margin:10px 0}.intro{opacity:.85;margin:0}
+nav{grid-column:1;display:flex;flex-direction:column;gap:8px;position:sticky;top:calc(16px + env(safe-area-inset-top,0px))}
+nav button{text-align:left;border-radius:8px;padding:12px 16px;font-weight:600}nav button.active{background:var(--accent);border-color:var(--accent);color:#2b2d42}
+button,textarea,select,input{font:inherit}button{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:10px 20px;cursor:pointer}button:hover{border-color:var(--ink)}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.action{background:var(--ink);color:var(--on);border-color:var(--ink);font-weight:600}.secondary{background:var(--card);color:var(--ink);border-color:var(--line)}
+.panel{grid-column:2;grid-row:2;display:none}.panel.active{display:block}
+.sectionhead{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:28px;padding-bottom:8px;border-bottom:2px solid var(--ink)}.panel>.sectionhead:first-child{margin-top:0}
+h2{font:600 28px var(--hf);margin:8px 0}h3{margin:30px 0 8px;padding-bottom:8px;border-bottom:2px solid var(--ink);font:600 22px var(--hf)}
+.badge{background:var(--soft);border:1.5px solid var(--ink);padding:3px 12px;border-radius:6px;white-space:nowrap;font-size:14px;font-weight:600}
+.lead{color:var(--muted)}.hint,.notice{font-size:14px;color:var(--muted)}.actions{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0;align-items:center}
+.vlink{margin:14px 0}.vlink a{color:var(--hl2);font-weight:700}
+label{display:block;font-weight:700;margin:18px 0 8px}
+textarea,input[type=text],input:not([type]),select{width:100%;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;color:var(--ink);background:var(--paper)}textarea{min-height:90px;resize:vertical;border-radius:14px;padding:14px}
+.item{border:1.5px solid var(--line);border-left:5px solid var(--accent);border-radius:4px 10px 10px 4px;background:var(--card);padding:18px 22px;margin:14px 0;overflow-wrap:anywhere}.item p{margin:0 0 10px}
+.gap{display:inline-block;width:min(100%,220px);padding:5px 10px}
+.opt{display:flex;gap:10px;align-items:center;margin:8px 0;padding:11px 14px;border:1.5px solid var(--line);border-radius:8px;background:var(--paper);cursor:pointer;font-weight:400}.opt:has(input:checked){background:var(--sel);border-color:var(--accent)}.opt input{width:19px;height:19px;flex:0 0 19px;accent-color:var(--ink);padding:0}
+.is-ok{outline:2px solid var(--good);outline-offset:2px;border-color:var(--good)!important}.is-bad{outline:2px solid var(--bad);outline-offset:2px;border-color:var(--bad)!important}
+.res{font-weight:700;margin:10px 0;min-height:28px}.ok{color:var(--good)}.bad{color:var(--bad)}
+.bank{display:flex;gap:10px;flex-wrap:wrap;background:var(--hdr);border-radius:10px;padding:18px;margin:16px 0}.bank span{background:var(--hdrt);color:#2b2d42;border-radius:6px;padding:4px 14px;font-weight:700;font-size:17px}
+details.key{margin-top:20px;background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:6px 22px}details.key summary{cursor:pointer;font:700 15px var(--bf);padding:8px 0}details.locked summary{opacity:.55;cursor:not-allowed}
+.scroller{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 16px;-webkit-overflow-scrolling:touch}
+.flip{flex:0 0 min(290px,82%);height:270px;perspective:900px;scroll-snap-align:start;cursor:pointer;outline-offset:3px;padding:0;border:0;background:none;text-align:left}
+.flip>div{position:relative;width:100%;height:100%;transition:transform .55s;transform-style:preserve-3d}.flip.on>div{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:10px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;overflow:auto}
+.front{background:var(--card);border:1.5px solid var(--line);border-left:5px solid var(--accent)}.back{background:var(--hdr);color:var(--hdrt);transform:rotateY(180deg);justify-content:center;border-bottom:5px solid var(--accent)}
+.face small{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;opacity:.7}.face q{quotes:none;font:600 19px/1.4 var(--hf)}.face .ph{font-weight:700;color:var(--hl);font-size:19px}.back b{color:var(--accent)}
+.drop{display:inline-block;min-width:96px;text-align:center;border-bottom:2.5px dashed var(--accent);background:var(--sel);border-radius:4px 4px 0 0;padding:0 8px;min-height:1.5em;font-weight:700;color:var(--hl);cursor:pointer;vertical-align:baseline}.drop.over{background:var(--accent);color:#2b2d42}
+.bank .chip{cursor:grab;user-select:none}.chip.used{opacity:.3}.chip.sel{outline:3px solid var(--accent);outline-offset:2px}
+.cmt{margin:8px 0 0!important;font-size:15px}.cmt.ok{color:var(--good)}.cmt.bad{color:var(--bad)}
+.mini{padding:4px 12px;font-size:14px;margin:4px 0 8px}.orig{font-weight:600}
+.story{font:19px/2.2 var(--hf)}.story select{width:auto;max-width:100%;display:inline-block;padding:2px 26px 2px 8px;font:700 17px var(--bf);color:var(--hl);margin:0 2px}
+.trow{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto;gap:10px;align-items:center;margin:8px 0;padding:10px 14px;background:var(--soft);border-radius:10px}.trow.used{border-left:5px solid var(--good)}.trow b{font-weight:700}.marks{color:var(--good);font-weight:700;letter-spacing:.08em;word-break:break-all;min-height:1.5em}.trow .mini{margin:0}.trow .btns{display:flex;gap:6px}
+@media(max-width:600px){.trow{grid-template-columns:1fr auto}.trow .marks{grid-column:1/-1;order:3}}
+.speakgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px;align-items:start;margin-top:18px}.speakgrid .sectionhead{margin-top:0}.speakgrid .trow{grid-template-columns:1fr auto}.speakgrid .trow .marks{grid-column:1/-1;order:3}.speakgrid .discussion{font-size:18px}
+@media(max-width:760px){.speakgrid{grid-template-columns:1fr}}
+.discussion{border:1.5px solid var(--line);border-left:5px solid var(--accent);border-radius:4px 10px 10px 4px;background:var(--card);padding:18px 22px;margin:14px 0;font:600 20px/1.5 var(--hf)}
+.foot{grid-column:1/-1;text-align:left;padding-top:18px;border-top:1.5px solid var(--line);font-size:13px;color:var(--muted);margin:0}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}header{padding:28px 22px}nav{grid-column:1;flex-direction:row;overflow-x:auto;position:static}nav button{white-space:nowrap}.panel{grid-column:1;grid-row:auto}}
+@media print{nav,.actions,.hint{display:none!important}.panel{display:block!important;margin:20px 0}body{background:#fff}}
+.qcard{background:var(--card);border:1.5px solid var(--line);border-left:5px solid var(--accent);border-radius:4px 10px 10px 4px;padding:20px 24px;margin-top:18px}.qtop{display:flex;justify-content:space-between;align-items:center;gap:12px}.qtext{font:600 24px/1.45 var(--hf);margin:14px 0 18px;min-height:3.2em}
+.timer{font:600 34px var(--hf);font-variant-numeric:tabular-nums}.timer.run{color:var(--hl2)}.timer.done{color:var(--bad)}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:6px}.tgrid .trow{grid-template-columns:1fr auto;padding:5px 10px;margin:0;gap:2px 8px;font-size:15px;line-height:1.3}.tgrid .trow .marks{grid-column:1/-1;order:3;min-height:0;font-size:13px}.tgrid .trow .marks:empty{display:none}.tgrid .mini{padding:1px 9px;font-size:14px;margin:0}
+</style></head><body>
+<main><header><div class="eyebrow">Listening comprehension</div><h1>Rewiring <em>Your Brain</em></h1><p class="intro">Watch · Notice · Say it naturally</p></header>
+<nav class="tabs"><button class="active" onclick="show(0)">1 · Predict</button><button onclick="show(1)">2 · Watch</button><button onclick="show(2)">3 · Notice and practice</button><button onclick="show(3)">4 · Say it naturally</button><button onclick="show(4)">5 · Speak</button></nav>
+
+<section class="panel active"><div class="sectionhead"><h2>What do you already think?</h2><span class="badge">Before watching</span></div>
+<p class="lead">The video is about neuroplasticity. <strong>Neuroplasticity</strong> is the brain’s ability to change itself by forming new connections throughout life. Use your own words to complete the sentences.</p>
+<div class="item"><p>“Not so long ago, people believed that the brain <input class="gap" id="p1" placeholder="…"> .”</p><p>“Today we know that the brain <input class="gap" id="p2" placeholder="…"> .”</p></div>
+<label for="p3">Think of a habit you changed, or a skill you learned as an adult. How did it feel at first? When did it get easier?</label><textarea id="p3"></textarea>
+<div class="actions"><button class="action" onclick="show(1)">Continue →</button></div></section>
+
+<section class="panel"><div class="sectionhead"><h2>Follow the big picture</h2><span class="badge">Watch · Gist</span></div>
+<p class="lead">The video has three chapters. Watch once without stopping, then answer.</p>
+<p class="vlink">▶ <a href="https://www.youtube.com/watch?v=ELpfYCZa87g" target="_blank" rel="noopener">Watch “Neuroplasticity” on YouTube ↗</a></p>
+<div class="item"><p><strong>1.</strong> Chapter 1: What did scientists used to believe, and what do they say now?</p><textarea id="w1"></textarea></div>
+<div class="item"><p><strong>2.</strong> Chapter 2: The brain is compared to roads. What happens to a road we use often, and to a road we stop using?</p><textarea id="w2"></textarea></div>
+<div class="item"><p><strong>3.</strong> Chapter 3: What does the speaker say we need to rewire our brains?</p><textarea id="w3"></textarea></div>
+<p class="hint" id="wHint">Answer all three questions to unlock the suggested answers.</p>
+<details class="key locked" id="wkey"><summary id="wSum">🔒 Suggested answers (locked)</summary>
+<p><strong>1.</strong> They used to think the brain was fixed once we became adults. Recent research shows it keeps changing throughout life.</p>
+<p><strong>2.</strong> Roads we use often get stronger, and the habit becomes easier. A new way of thinking creates a new road. An old road that is used less often weakens.</p>
+<p><strong>3.</strong> Repeated, directed attention towards the change you want.</p></details>
+<div class="actions"><button class="action secondary" onclick="show(0)">← Back</button><button class="action" onclick="show(2)">Continue →</button></div></section>
+
+<section class="panel"><div class="sectionhead"><h2>Expressions from the video</h2><span class="badge">Notice and practice</span></div>
+<p class="lead">Read the expressions from the video and their definitions (tap a card to flip it). Then watch again and listen for the expressions.</p>
+<p class="vlink">▶ <a href="https://www.youtube.com/watch?v=ELpfYCZa87g" target="_blank" rel="noopener">Watch “Neuroplasticity” on YouTube ↗</a></p><div class="scroller">
+<div class="flip" tabindex="0" role="button" aria-label="Flip card" onclick="this.classList.toggle('on')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.classList.toggle('on')}"><div><div class="face front"><small>From the video</small><q>Not so long ago, many scientists believed…</q><span class="ph">not so long ago</span></div><div class="face back"><small>Definition</small><p style="margin:8px 0 0"><b>not so long ago</b> = recently, in the fairly recent past. Great for introducing a change in thinking.</p></div></div></div>
+<div class="flip" tabindex="0" role="button" aria-label="Flip card" onclick="this.classList.toggle('on')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.classList.toggle('on')}"><div><div class="face front"><small>From the video</small><q>…hard-wired, and fixed by the time we became adults</q><span class="ph">hard-wired</span></div><div class="face back"><small>Definition</small><p style="margin:8px 0 0"><b>hard-wired</b> = fixed from birth and impossible to change.</p></div></div></div>
+<div class="flip" tabindex="0" role="button" aria-label="Flip card" onclick="this.classList.toggle('on')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.classList.toggle('on')}"><div><div class="face front"><small>From the video</small><q>…recent advances in only the last decade…</q><span class="ph">advances</span></div><div class="face back"><small>Definition</small><p style="margin:8px 0 0"><b>advances</b> = new discoveries or progress, especially in science, technology or medicine. Often used in the plural: <em>advances in medicine</em>.</p></div></div></div>
+<div class="flip" tabindex="0" role="button" aria-label="Flip card" onclick="this.classList.toggle('on')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.classList.toggle('on')}"><div><div class="face front"><small>From the video</small><q>There are billions of pathways, or roads…</q><span class="ph">pathways</span></div><div class="face back"><small>Definition</small><p style="margin:8px 0 0"><b>pathways</b> = routes along which signals travel in the brain. In everyday English, a path or route to a goal: <em>a pathway to success</em>.</p></div></div></div>
+<div class="flip" tabindex="0" role="button" aria-label="Flip card" onclick="this.classList.toggle('on')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.classList.toggle('on')}"><div><div class="face front"><small>From the video</small><q>…our established ways of thinking, feeling and doing</q><span class="ph">established ways of thinking</span></div><div class="face back"><small>Definition</small><p style="margin:8px 0 0"><b>established ways of thinking</b> = habits of thought that have been in place for a long time. Compare: <em>established routines, established practice</em>.</p></div></div></div>
+<div class="flip" tabindex="0" role="button" aria-label="Flip card" onclick="this.classList.toggle('on')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.classList.toggle('on')}"><div><div class="face front"><small>From the video</small><q>Every time we think in a certain way… we strengthen this road</q><span class="ph">strengthen</span></div><div class="face back"><small>Definition</small><p style="margin:8px 0 0"><b>strengthen</b> = make stronger. The opposite is <b>weaken</b>. Natural partners: <em>strengthen a habit, a connection, a relationship</em>.</p></div></div></div>
+<div class="flip" tabindex="0" role="button" aria-label="Flip card" onclick="this.classList.toggle('on')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.classList.toggle('on')}"><div><div class="face front"><small>From the video</small><q>We start carving out a new road</q><span class="ph">carve out</span></div><div class="face back"><small>Definition</small><p style="margin:8px 0 0"><b>carve out</b> = create something gradually through effort (a path, a career, a niche).</p></div></div></div>
+<div class="flip" tabindex="0" role="button" aria-label="Flip card" onclick="this.classList.toggle('on')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.classList.toggle('on')}"><div><div class="face front"><small>From the video</small><q>…becomes second nature</q><span class="ph">second nature</span></div><div class="face back"><small>Definition</small><p style="margin:8px 0 0"><b>second nature</b> = so familiar that you do it without thinking.</p></div></div></div>
+<div class="flip" tabindex="0" role="button" aria-label="Flip card" onclick="this.classList.toggle('on')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.classList.toggle('on')}"><div><div class="face front"><small>From the video</small><q>The old pathway… weakens</q><span class="ph">weaken</span></div><div class="face back"><small>Definition</small><p style="margin:8px 0 0"><b>weaken</b> = become less strong. Natural partners: <em>a connection weakens, a habit weakens, weaken your resolve</em>.</p></div></div></div>
+<div class="flip" tabindex="0" role="button" aria-label="Flip card" onclick="this.classList.toggle('on')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.classList.toggle('on')}"><div><div class="face front"><small>From the video</small><q>…is neuroplasticity in action</q><span class="ph">X in action</span></div><div class="face back"><small>Definition</small><p style="margin:8px 0 0"><b>X in action</b> = a clear example of X happening.</p></div></div></div>
+<div class="flip" tabindex="0" role="button" aria-label="Flip card" onclick="this.classList.toggle('on')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.classList.toggle('on')}"><div><div class="face front"><small>From the video</small><q>The good news is that we all have the ability to…</q><span class="ph">The good news is (that)…</span></div><div class="face back"><small>Definition</small><p style="margin:8px 0 0"><b>The good news is (that)…</b> = a natural way to turn from a problem to something positive.</p></div></div></div>
+<div class="flip" tabindex="0" role="button" aria-label="Flip card" onclick="this.classList.toggle('on')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.classList.toggle('on')}"><div><div class="face front"><small>From the video</small><q>…experienced neuroplasticity firsthand</q><span class="ph">experience (something) first-hand</span></div><div class="face back"><small>Definition</small><p style="margin:8px 0 0"><b>experience (something) first-hand</b> = know it from your own direct experience, not from reading or hearing about it.</p></div></div></div>
+</div><p class="hint">← Scroll sideways · tap a card to flip it →</p><div class="sectionhead"><h2>Practise the vocabulary</h2><span class="badge">Vocabulary</span></div>
+<h3>A · Match each expression to its meaning</h3><div id="match"></div><button class="action secondary" onclick="chk('match')">Check</button><p class="res" id="matchR"></p>
+<h3>B · Complete the sentences</h3>
+<p class="hint">Tap a phrase, then tap a gap to complete sentences. Tap a filled gap to clear it.</p><p class="bank" id="gbank"></p>
+<div id="gaps"></div><button class="action secondary" onclick="chkGaps()">Check</button><p class="res" id="gapR"></p>
+<details class="key"><summary>Answer key</summary>
+<p><strong>A:</strong> 1–B, 2–B, 3–A, 4–B, 5–A, 6–B, 7–B, 8–B, 9–C, 10–C, 11–C.</p>
+<p><strong>B:</strong> 1. Not so long ago; 2. hard-wired; 3. carve out; 4. second nature; 5. first-hand; 6. in action; 7. The good news is; 8. established ways of thinking; 9. pathways; 10. strengthen; 11. advances; 12. weaken.</p></details>
+<div class="actions"><button class="action secondary" onclick="show(1)">← Back</button><button class="action" onclick="show(3)">Continue →</button></div></section>
+
+<section class="panel"><div class="sectionhead"><h2>Say it naturally</h2><span class="badge">Say it naturally</span></div>
+<h3>Task A · Rewrite the sentences</h3>
+<p>Rewrite each sentence using the expression in brackets. Keep the meaning. You can select the original sentence, or use the button to copy it into your answer box and edit it.</p>
+<div class="item"><p><span class="orig" id="o1">Recently, many offices still used fax machines.</span> <b class="hl2">(not so long ago)</b></p><button class="secondary mini" onclick="cp('o1','r1')">Copy sentence to my answer ↓</button><textarea id="r1" aria-label="Your rewrite 1"></textarea></div>
+<div class="item"><p><span class="orig" id="o2">After a few months, driving on the left was something I did automatically.</span> <b class="hl2">(second nature)</b></p><button class="secondary mini" onclick="cp('o2','r2')">Copy sentence to my answer ↓</button><textarea id="r2" aria-label="Your rewrite 2"></textarea></div>
+<div class="item"><p><span class="orig" id="o3">Regular exercise will make your muscles stronger.</span> <b class="hl2">(strengthen)</b></p><button class="secondary mini" onclick="cp('o3','r3')">Copy sentence to my answer ↓</button><textarea id="r3" aria-label="Your rewrite 3"></textarea></div>
+<div class="item"><p><span class="orig" id="o4">If you stop practising, your skills will slowly become less strong.</span> <b class="hl2">(weaken)</b></p><button class="secondary mini" onclick="cp('o4','r4')">Copy sentence to my answer ↓</button><textarea id="r4" aria-label="Your rewrite 4"></textarea></div>
+<h3>Task B · Which sounds more natural?</h3><div id="nat"></div><button class="action secondary" onclick="chkNat()">Check</button><p class="res" id="natR"></p>
+<h3>Task C · Complete the story</h3>
+<p class="hint">Choose the correct phrase from each drop-down menu.</p>
+<div class="item story" id="story"></div><button class="action secondary" onclick="chkStory()">Check</button><p class="res" id="storyR"></p>
+<details class="key"><summary>Answer key</summary>
+<p><strong>A (models):</strong> Not so long ago, many offices still used fax machines. / After a few months, driving on the left became second nature. / Regular exercise will strengthen your muscles. / If you stop practising, your skills will slowly weaken.</p>
+<p><strong>B:</strong> 1–A, 2–B, 3–B, 4–A, 5–B, 6–A.</p>
+<p><strong>C:</strong> 1. Not so long ago; 2. hard-wired; 3. advances; 4. strengthen; 5. carve out; 6. second nature; 7. established ways of thinking; 8. weaken; 9. first-hand.</p></details>
+<div class="actions"><button class="action secondary" onclick="show(2)">← Back</button><button class="action" onclick="show(4)">Continue →</button></div></section>
+
+<section class="panel"><div class="sectionhead"><h2>Your turn</h2><span class="badge">Speak &amp; write</span></div>
+<p class="lead">Answer aloud with a partner, then write your best answer. Try to use as many target phrases from the lesson as you can.</p>
+<div class="qcard"><div class="qtop"><span class="badge" id="qNum">Question</span><span class="timer" id="tmr" aria-live="off">2:00</span></div>
+<p class="qtext" id="qText">Press “Next question” to get a random question.</p>
+<div class="actions" style="margin:0"><button class="action" onclick="nextQ()">Next question ▶</button><button class="secondary" id="tBtn" onclick="tToggle()">▶ Start 2:00 timer</button><button class="secondary" onclick="tRst()">Reset timer</button></div></div>
+<div class="sectionhead"><h2>Target phrases</h2><span class="badge" id="tTotal">0 uses</span></div>
+<p class="hint">Each phrase can be used more than once. Tap “+ Used” every time you use a phrase while speaking, and “–” to undo.</p>
+<div id="tally" class="tgrid"></div><div class="actions" style="margin:8px 0 0"><button class="secondary mini" onclick="tReset()">Reset all ticks</button></div>
+<div class="actions"><button class="action secondary" onclick="show(3)">← Back</button></div></section>
+<p class="foot">© Kateryna Tomko · Listening Comprehension · Rewiring Your Brain</p>
+</main>
+<script>
+const M=[["not so long ago","C"],["hard-wired","E"],["carve out","A"],["second nature","F"],["experience first-hand","B"],["in action","D"],["established ways of thinking","G"],["advances","H"],["pathways","I"],["strengthen","J"],["weaken","K"]];
+const D={A:"create gradually through effort",B:"from your own direct experience",C:"recently, in the fairly recent past",D:"shown clearly while it is happening",E:"fixed and unable to change",F:"something you do without thinking",G:"habits of thought that have been in place for a long time",H:"new discoveries or progress, especially in science",I:"routes along which signals travel in the brain",J:"make stronger",K:"become less strong"};
+const MAPK={"not so long ago":"C","hard-wired":"E","carve out":"A","second nature":"F","experience first-hand":"B","in action":"D","established ways of thinking":"G","advances":"H","pathways":"I","strengthen":"J","weaken":"K"};
+function opts(i){const c=MAPK[M[i][0]],o=Object.keys(D).filter(k=>k!==c);return [c,o[(i*2)%o.length],o[(i*2+5)%o.length]].sort()}
+document.getElementById('match').innerHTML=M.map((m,i)=>`<div class="item" id="mi${i}"><p><b>${i+1}. ${m[0]}</b></p>${opts(i).map((k,j)=>`<label class="opt"><input type="radio" name="m${i}" value="${k}"><span><b>${'ABC'[j]}.</b> ${D[k]}</span></label>`).join('')}</div>`).join('');
+const MAP={"not so long ago":"C","hard-wired":"E","carve out":"A","second nature":"F","experience first-hand":"B","in action":"D","established ways of thinking":"G","advances":"H","pathways":"I","strengthen":"J","weaken":"K"};
+const mk=(el,ok)=>{el.classList.remove('is-ok','is-bad');el.classList.add(ok?'is-ok':'is-bad')};
+function chk(){let c=0;M.forEach((m,i)=>{const r=document.querySelector('input[name=m'+i+']:checked'),ok=!!r&&r.value===MAP[m[0]];if(ok)c++;mk(document.getElementById('mi'+i),ok)});const r=document.getElementById('matchR');r.textContent=c+" / 11 correct";r.className='res '+(c==11?'ok':'bad')}
+const G=[["___, many people believed adults could not learn new skills.","not so long ago"],["Some people think that intelligence is ___ and can’t be improved.","hard-wired"],["She wanted to ___ a new career in design.","carve out"],["After years of practice, speaking in public became ___.","second nature"],["I’ve seen how hard farming is ___; I grew up on a farm.","first-hand"],["Watching her learn to walk again was recovery ___.","in action"],["___ you don’t need to be an expert to start.","The good news is"],["Her ___ were challenged when she moved abroad.","established ways of thinking"],["Learning a language creates new ___ in the brain.","pathways"],["Regular practice will ___ your memory.","strengthen"],["Recent ___ in medicine have changed how we treat the condition.","advances"],["If you stop using a skill, it will slowly ___.","weaken"]];
+const AN=G.map(g=>g[1]),gv={};let selW=null;
+const cap=w=>w.charAt(0).toUpperCase()+w.slice(1);
+const nz2=x=>x.trim().toLowerCase().replace(/-/g,'');
+document.getElementById('gaps').innerHTML=G.map((g,i)=>`<div class="item"><p>${i+1}. ${g[0].replace('___','<span class="drop" id="g'+i+'" data-i="'+i+'"></span>')}</p><p class="cmt" id="c${i}"></p></div>`).join('');
+document.getElementById('gbank').innerHTML=[4,11,0,8,2,6,1,9,5,10,3,7].map(j=>`<span class="chip" draggable="true" data-w="${AN[j]}">${AN[j]}</span>`).join('');
+function rd(){G.forEach((g,i)=>{const e=document.getElementById('g'+i),w=gv[i];e.textContent=w?(g[0].startsWith('___')?cap(w):w):''});document.querySelectorAll('#gbank .chip').forEach(c=>{c.classList.toggle('used',Object.values(gv).includes(c.dataset.w));c.classList.toggle('sel',selW===c.dataset.w)})}
+function place(i,w){for(const k in gv)if(gv[k]===w)delete gv[k];gv[i]=w;selW=null;const e=document.getElementById('g'+i);e.classList.remove('is-ok','is-bad');document.getElementById('c'+i).textContent='';rd()}
+document.querySelectorAll('#gbank .chip').forEach(c=>{c.addEventListener('dragstart',e=>{e.dataTransfer.setData('text/plain',c.dataset.w);e.dataTransfer.effectAllowed='move'});c.addEventListener('click',()=>{selW=selW===c.dataset.w?null:c.dataset.w;rd()})});
+document.querySelectorAll('.drop').forEach(d=>{const i=+d.dataset.i;d.addEventListener('dragover',e=>{e.preventDefault();d.classList.add('over')});d.addEventListener('dragleave',()=>d.classList.remove('over'));d.addEventListener('drop',e=>{e.preventDefault();d.classList.remove('over');const w=e.dataTransfer.getData('text/plain');if(AN.includes(w))place(i,w)});d.addEventListener('click',()=>{if(selW)place(i,selW);else if(gv[i]){delete gv[i];d.classList.remove('is-ok','is-bad');document.getElementById('c'+i).textContent='';rd()}})});
+function chkGaps(){let c=0;G.forEach((g,i)=>{const e=document.getElementById('g'+i),ok=!!gv[i]&&nz2(gv[i])===nz2(g[1]);if(ok)c++;mk(e,ok);const t=g[0].replace('___',g[0].startsWith('___')?cap(g[1]):g[1]),m=document.getElementById('c'+i);m.className='cmt '+(ok?'ok':'bad');m.textContent=(ok?'✓ ':'✗ Correct sentence: ')+t});const r=document.getElementById('gapR');r.textContent=c+" / 12 correct";r.className='res '+(c==12?'ok':'bad')}
+function show(n){document.querySelectorAll('.panel').forEach((x,i)=>x.classList.toggle('active',i===n));document.querySelectorAll('.tabs button').forEach((b,i)=>b.classList.toggle('active',i===n));scrollTo(0,0)}
+function dl(){const ids=['p1','p2','p3','w1','w2','w3','r1','r2','r3','ref'];const t=ids.map(i=>i+': '+(document.getElementById(i).value||'')).join('\n\n');const a=document.createElement('a');a.href='data:text/plain;charset=utf-8,'+encodeURIComponent(t);a.download='my-answers.txt';a.click()}
+
+const N=[["After a few months, driving on the left became second nature.","After a few months, driving on the left became my second natural.","A"],["I’ve seen how stressful that job is by hand.","I’ve seen how stressful that job is first-hand.","B"],["Regular practice will make strong your memory.","Regular practice will strengthen your memory.","B"],["She’s trying to carve out a career in design.","She’s trying to cut out a career in design.","A"],["Recent advances on medicine have been remarkable.","Recent advances in medicine have been remarkable.","B"],["Old habits weaken when you stop repeating them.","Old habits go weak when you stop repeating them.","A"]];
+const NK=["B","A","B","A","B","A"];
+document.getElementById('nat').innerHTML=N.map((n,i)=>`<div class="item"><p><b>A.</b> ${n[0]}<br><b>B.</b> ${n[1]}</p><select id="n${i}"><option value="">Choose…</option><option>A</option><option>B</option></select></div>`).join('');
+function chkNat(){let c=0;NK.forEach((k,i)=>{const e=document.getElementById('n'+i),ok=e.value===k;if(ok)c++;mk(e.parentElement,ok)});const r=document.getElementById('natR');r.textContent=c+" / 6 correct";r.className='res '+(c==6?'ok':'bad')}
+const S=["not so long ago","hard-wired","advances","strengthen","carve out","second nature","established ways of thinking","weaken","first-hand"];
+const T=["___, Marta believed she was too old to learn the guitar. She thought musical ability was ___ and fixed by adulthood. Then she read about recent ___ in brain science and decided to try. At first every chord felt awkward, but she practised daily. Each session helped ___ the connections in her brain, and slowly she began to ___ a new habit. After six months, playing had become ___. Her old ___ (“I’m just not musical”) started to ___. Marta says she has experienced neuroplasticity ___."];
+const SO=["second nature","weaken","advances","first-hand","not so long ago","carve out","hard-wired","established ways of thinking","strengthen"];
+let k=0;document.getElementById('story').innerHTML=T[0].replace(/___/g,()=>{const f=k===0,h=`<select id="s${k}" aria-label="Blank ${k+1}"><option value="">…</option>${SO.map(w=>`<option value="${w}">${f?w.charAt(0).toUpperCase()+w.slice(1):w}</option>`).join('')}</select>`;k++;return h});
+function cp(o,r){const t=document.getElementById(o).textContent,e=document.getElementById(r);e.value=t;e.focus();try{navigator.clipboard.writeText(t).catch(()=>{})}catch(x){}}
+const nz=x=>x.toLowerCase().replace(/[-\s]/g,'');
+function chkStory(){let c=0;S.forEach((a,i)=>{const e=document.getElementById('s'+i),ok=nz(e.value)===nz(a);if(ok)c++;mk(e,ok)});const r=document.getElementById('storyR');r.textContent=c+" / 9 correct";r.className='res '+(c==9?'ok':'bad')}
+
+function unlockW(){const ok=['w1','w2','w3'].every(i=>document.getElementById(i).value.trim().length>=5);const k=document.getElementById('wkey');if(ok&&k.classList.contains('locked')){k.classList.remove('locked');document.getElementById('wSum').textContent='Suggested answers';document.getElementById('wHint').textContent='Unlocked. Compare your answers.'}}
+['w1','w2','w3'].forEach(i=>document.getElementById(i).addEventListener('input',unlockW));
+document.getElementById('wSum').addEventListener('click',e=>{if(document.getElementById('wkey').classList.contains('locked'))e.preventDefault()});
+
+const TP=["not so long ago","hard-wired","advances","pathways","established ways of thinking","strengthen","carve out","second nature","weaken","X in action","The good news is (that)…","experience (something) first-hand"],tc=TP.map(()=>0);
+function tRender(){document.getElementById('tally').innerHTML=TP.map((t,i)=>`<div class="trow${tc[i]?' used':''}"><b>${t}</b><span class="marks" aria-label="${tc[i]} uses">${'✓ '.repeat(tc[i])}</span><span class="btns"><button class="secondary mini" onclick="tAdd(${i},1)">+ Used</button><button class="secondary mini" onclick="tAdd(${i},-1)" aria-label="Undo">–</button></span></div>`).join('');const n=tc.reduce((a,b)=>a+b,0),d=tc.filter(x=>x>0).length;document.getElementById('tTotal').textContent=d+' / '+TP.length+' phrases · '+n+' uses'}
+function tAdd(i,d){tc[i]=Math.max(0,tc[i]+d);tRender()}
+function tReset(){tc.fill(0);tRender()}
+tRender();
+
+const QS=["Describe a habit you “rewired”. What was the old road, and what is the new one?","What is something that is second nature to you now, but was difficult at first?","Think of something people believed not so long ago that we now know is not true. What changed their minds?","Which skill or habit would you like to strengthen, and which would you like to let weaken? What would you do to make that happen?","A friend wants to carve out a new daily routine. What advice would you give, and what is the good news for beginners?"];
+let qo=[],qi=0,last=-1;
+function shuf(){const a=QS.map((_,i)=>i);for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}if(a[0]===last&&a.length>1)[a[0],a[1]]=[a[1],a[0]];return a}
+function nextQ(){if(qi>=qo.length){qo=shuf();qi=0}last=qo[qi];qi++;document.getElementById('qText').textContent=QS[last];document.getElementById('qNum').textContent='Question '+qi+' of '+QS.length;tRst()}
+let tLeft=120,tEnd=0,tInt=null;
+function tShow(){const m=Math.floor(tLeft/60),sec=tLeft%60,e=document.getElementById('tmr');e.textContent=tLeft<=0?'Time’s up!':m+':'+String(sec).padStart(2,'0');e.className='timer'+(tInt?' run':'')+(tLeft<=0?' done':'')}
+function tStop(){clearInterval(tInt);tInt=null}
+function tToggle(){const b=document.getElementById('tBtn');if(tInt){tStop();b.textContent='▶ Resume';tShow();return}if(tLeft<=0)tLeft=120;tEnd=Date.now()+tLeft*1000;tInt=setInterval(()=>{tLeft=Math.max(0,Math.ceil((tEnd-Date.now())/1000));if(tLeft<=0){tStop();b.textContent='▶ Start 2:00 timer'}tShow()},250);b.textContent='⏸ Pause';tShow()}
+function tRst(){tStop();tLeft=120;document.getElementById('tBtn').textContent='▶ Start 2:00 timer';tShow()}
+</script></body></html>
